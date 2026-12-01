@@ -60,7 +60,7 @@
   },
   "dependencies": {
     "framer-motion": "^14.14.0",
-    "lucide-react": "^1.79.0"
+    "lucide-react": "^1.83.0"
   },
   "peerDependencies": {
     "react": ">=18",
