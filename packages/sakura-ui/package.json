@@ -59,7 +59,7 @@
     "check:package": "publint && attw --pack . --exclude-entrypoints ./styles.css"
   },
   "dependencies": {
-    "framer-motion": "^14.14.0",
+    "framer-motion": "^15.0.1",
     "lucide-react": "^1.79.0"
   },
   "peerDependencies": {
